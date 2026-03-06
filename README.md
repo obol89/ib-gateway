@@ -1,6 +1,6 @@
 # IB Gateway Docker Setup
 
-Run Interactive Brokers Gateway in Docker using [gnzsnz/ib-gateway](https://github.com/gnzsnz/ib-gateway).
+Run Interactive Brokers Gateway in Docker using [gnzsnz/ib-gateway](https://github.com/gnzsnz/ib-gateway-docker).
 
 ## Setup
 
